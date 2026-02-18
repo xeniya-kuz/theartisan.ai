@@ -1,0 +1,12 @@
+services:
+  web:
+    build:
+      context: ./web
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - CPG_DB_PATH=/data/cpg.sqlite
+      - NODE_ENV=production
+    volumes:
+      - ./data:/data:ro

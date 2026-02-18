@@ -4,7 +4,15 @@
 
 This archive ships `cpg-gen` — a Code Property Graph (CPG) generator for Go projects. A CPG fuses the abstract syntax tree, control flow graph, data flow graph, call graph, type system, and static analysis results into a single queryable graph stored as an SQLite database.
 
-Three Go modules are included: **Prometheus**, **client_golang**, and **prometheus-adapter**. You will add a fourth module yourself (see below).
+Three Go modules are referenced as git submodules: **Prometheus**, **client_golang**, and **prometheus-adapter**. You will add a fourth module yourself (see below).
+
+## Setup
+
+```bash
+git submodule update --init
+```
+
+This fetches the three source modules from GitHub.
 
 ## Prerequisites
 
@@ -64,14 +72,14 @@ Render the package dependency graph from `dashboard_package_graph` (~170 package
 
 ## Evaluation Criteria
 
-| Criterion | Weight |
-|---|---|
-| Graph work — visualization, interactivity, meaningful subgraph selection | 25% |
-| Developer utility — how effectively the tool aids code comprehension | 20% |
-| Engineering quality — architecture, clean code, separation of concerns | 20% |
-| Performance — smooth operation on the full dataset | 15% |
-| Schema exploration — depth of investigation, creative use of the data | 10% |
-| UI/UX — intuitive interface, loading states, error handling | 10% |
+| Criterion                                                                | Weight |
+| ------------------------------------------------------------------------ | ------ |
+| Graph work — visualization, interactivity, meaningful subgraph selection | 25%    |
+| Developer utility — how effectively the tool aids code comprehension     | 20%    |
+| Engineering quality — architecture, clean code, separation of concerns   | 20%    |
+| Performance — smooth operation on the full dataset                       | 15%    |
+| Schema exploration — depth of investigation, creative use of the data    | 10%    |
+| UI/UX — intuitive interface, loading states, error handling              | 10%    |
 
 ## Submission Format
 
@@ -83,6 +91,6 @@ Render the package dependency graph from `dashboard_package_graph` (~170 package
 
 24 hours from the moment you begin.
 
-## Questions?
+## Solution
 
-If anything is unclear or you run into issues, reach out to [matvei@theartisan.ai](mailto:matvei@theartisan.ai).
+described [here](/web/README.md) and [here](/web/DECISIONS.md)

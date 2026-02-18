@@ -1,0 +1,8 @@
+web/.next
+web/node_modules
+data/
+alertmanager/
+node_exporter/
+cpg-gen.exe
+delete
+.next
