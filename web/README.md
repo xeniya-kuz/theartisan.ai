@@ -1,5 +1,3 @@
----
-
 ## Solution
 
 ### What was built
